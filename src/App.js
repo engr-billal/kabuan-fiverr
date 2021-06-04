@@ -12,6 +12,10 @@ import Impacts from './pages/impacts'
 import Login from './pages/login'
 import Perimeter from './pages/perimeter'
 import Reports from './pages/reports'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	return (
@@ -44,4 +48,4 @@ function App() {
 	)
 }
 
-export default App
+export default App;
